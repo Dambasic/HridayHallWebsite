@@ -206,6 +206,18 @@ export const Footer: React.FC<FooterProps> = ({ onOpenWhatsAppModal }) => {
                 {agencyName}
               </span>
             </span>
+
+            <span className="hidden sm:inline text-gold-500/30 text-[10px]" aria-hidden="true">&bull;</span>
+
+            <a
+              href="https://www.pehchaandigital.online/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[10px] text-ivory-200/70 hover:text-gold-300 transition-colors"
+              aria-label="Made by Pehchaan Digital"
+            >
+              Made by Pehchaan Digital
+            </a>
           </div>
         </div>
       </div>
